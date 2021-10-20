@@ -2,56 +2,56 @@
 ## sigla - StringType
 Código formado por grupos de tres letras que designan a cada aeropuerto de Colombia
 
-+-----+-----+
-|sigla|count|
-+-----+-----+
-|  AFI|    2|
-|  BNP|    1|
-|  TCO|    2|
-|  CPL|    1|
-|  9BR|    1|
-|  EJU|    1|
-|  GYM|    1|
-|  9MO|    2|
-|  9DC|    1|
-|  FLA|    1|
-|  CLO|    1|
-|  OTU|    1|
-|  MFS|    1|
-|  PPN|    1|
-|  9AR|    1|
-|  OCV|    1|
-|  7HF|    2|
-|  9AN|    1|
-|  AUC|    1|
-|  URR|    1|
-+-----+-----+
++-----+-----+<br/>
+|sigla|count|<br/>
++-----+-----+<br/>
+|  AFI|    2|<br/>
+|  BNP|    1|<br/>
+|  TCO|    2|<br/>
+|  CPL|    1|<br/>
+|  9BR|    1|<br/>
+|  EJU|    1|<br/>
+|  GYM|    1|<br/>
+|  9MO|    2|<br/>
+|  9DC|    1|<br/>
+|  FLA|    1|<br/>
+|  CLO|    1|<br/>
+|  OTU|    1|<br/>
+|  MFS|    1|<br/>
+|  PPN|    1|<br/>
+|  9AR|    1|<br/>
+|  OCV|    1|<br/>
+|  7HF|    2|<br/>
+|  9AN|    1|<br/>
+|  AUC|    1|<br/>
+|  URR|    1|<br/>
++-----+-----+<br/>
 ## iata - StringType
 Código IATA (International Air Transport Association)
 
 +----+-----+
 |iata|count|
 +----+-----+
-| AFI|    2|
-| CPL|    1|
-| FLA|    1|
-| CLO|    1|
-| OTU|    1|
-| MFS|    1|
-| PPN|    1|
-| nan|  209|
-| OCV|    1|
-| AUC|    1|
-| URR|    1|
-| VVC|    1|
-| MTR|    1|
-| VGZ|    1|
-| AZT|    1|
-| BUN|    1|
-| SMR|    1|
-| BOG|    2|
-| TLU|    2|
-| UIB|    2|
+| AFI|    2|<br/>
+| CPL|    1|<br/>
+| FLA|    1|<br/>
+| CLO|    1|<br/>
+| OTU|    1|<br/>
+| MFS|    1|<br/>
+| PPN|    1|<br/>
+| nan|  209|<br/>
+| OCV|    1|<br/>
+| AUC|    1|<br/>
+| URR|    1|<br/>
+| VVC|    1|<br/>
+| MTR|    1|<br/>
+| VGZ|    1|<br/>
+| AZT|    1|<br/>
+| BUN|    1|<br/>
+| SMR|    1|<br/>
+| BOG|    2|<br/>
+| TLU|    2|<br/>
+| UIB|    2|<br/>
 +----+-----+
 ## nombre - StringType
 Nombre del aeropuerto o aeródromo
@@ -59,26 +59,26 @@ Nombre del aeropuerto o aeródromo
 +--------------------+-----+
 |              nombre|count|
 +--------------------+-----+
-|                TOLU|    2|
-|             BETANIA|    1|
-|GUSTAVO ROJAS PIN...|    2|
-|ANTONIO ROLDAN BE...|    1|
-|        LOS REMANSOS|    2|
-|        LLANO CAUCHO|    2|
-| FLAMINIO S. CAMACHO|    1|
-|      ANTONIO NARIÑO|    1|
-|           EL MEDANO|    1|
-|    HACIENDA LA JOYA|    1|
-|           EL CARAÑO|    2|
-|          EL EMBRUJO|    1|
-|    SAN LUIS DE PACA|    2|
-|GAVILAN DE LA PASCUA|    2|
-|GUILLERMO GOMEZ O...|    1|
-|          VANGUARDIA|    1|
-|          EL DELIRIO|    2|
-|CAROLINA DEL PRIN...|    2|
-|          TALANQUERA|    1|
-|             SEVILLA|    1|
+|                TOLU|    2|<br/>
+|             BETANIA|    1|<br/>
+|GUSTAVO ROJAS PIN...|    2|<br/>
+|ANTONIO ROLDAN BE...|    1|<br/>
+|        LOS REMANSOS|    2|<br/>
+|        LLANO CAUCHO|    2|<br/>
+| FLAMINIO S. CAMACHO|    1|<br/>
+|      ANTONIO NARIÑO|    1|<br/>
+|           EL MEDANO|    1|<br/>
+|    HACIENDA LA JOYA|    1|<br/>
+|           EL CARAÑO|    2|<br/>
+|          EL EMBRUJO|    1|<br/>
+|    SAN LUIS DE PACA|    2|<br/>
+|GAVILAN DE LA PASCUA|    2|<br/>
+|GUILLERMO GOMEZ O...|    1|<br/>
+|          VANGUARDIA|    1|<br/>
+|          EL DELIRIO|    2|<br/>
+|CAROLINA DEL PRIN...|    2|<br/>
+|          TALANQUERA|    1|<br/>
+|             SEVILLA|    1|<br/>
 +--------------------+-----+
 ## municipio - StringType
 Municipio en el cual se ubica el aeropuerto o aeródromo
@@ -86,26 +86,26 @@ Municipio en el cual se ubica el aeropuerto o aeródromo
 +--------------+-----+
 |     municipio|count|
 +--------------+-----+
-|         Paipa|    2|
-|         Ataco|    1|
-|      Curumaní|    1|
-|        Amalfi|    2|
-|     Florencia|    1|
-|   Providencia|    1|
-|    Tolú Viejo|    2|
-|          Tame|    1|
-|       Acacías|    2|
-|      Magangué|    1|
-|        Arauca|   10|
-| Puerto Boyacá|    2|
-|      Ariguaní|    2|
-|        Quibdó|    2|
-|        Carepa|    1|
-|Santa Catalina|    2|
-|       El Paso|    2|
-|      Remedios|    1|
-|        Fortul|    2|
-|       Córdoba|    1|
+|         Paipa|    2|<br/>
+|         Ataco|    1|<br/>
+|      Curumaní|    1|<br/>
+|        Amalfi|    2|<br/>
+|     Florencia|    1|<br/>
+|   Providencia|    1|<br/>
+|    Tolú Viejo|    2|<br/>
+|          Tame|    1|<br/>
+|       Acacías|    2|<br/>
+|      Magangué|    1|<br/>
+|        Arauca|   10|<br/>
+| Puerto Boyacá|    2|<br/>
+|      Ariguaní|    2|<br/>
+|        Quibdó|    2|<br/>
+|        Carepa|    1|<br/>
+|Santa Catalina|    2|<br/>
+|       El Paso|    2|<br/>
+|      Remedios|    1|<br/>
+|        Fortul|    2|<br/>
+|       Córdoba|    1|<br/>
 +--------------+-----+
 ## departamento - StringType
 Departamento en el cual se ubica el aeropuerto o aeródromo
@@ -113,26 +113,26 @@ Departamento en el cual se ubica el aeropuerto o aeródromo
 +----------------+-----+
 |    departamento|count|
 +----------------+-----+
-| Valle del Cauca|   10|
-|       Antioquia|    9|
-|           Sucre|    4|
-|          Arauca|   15|
-|          Nariño|    6|
-|           Cesar|    8|
-|        Guaviare|    1|
-|       Magdalena|    7|
-|         Córdoba|    7|
-|         Vichada|   13|
-|San Andrés islas|    2|
-|         Bolívar|    8|
-|            null|  292|
-|           Huila|    4|
-|        Putumayo|    3|
-|            Meta|   35|
-|       Santander|   14|
-|        Casanare|   82|
-|           Cauca|    4|
-|         Guainía|    6|
+| Valle del Cauca|   10|<br/>
+|       Antioquia|    9|<br/>
+|           Sucre|    4|<br/>
+|          Arauca|   15|<br/>
+|          Nariño|    6|<br/>
+|           Cesar|    8|<br/>
+|        Guaviare|    1|<br/>
+|       Magdalena|    7|<br/>
+|         Córdoba|    7|<br/>
+|         Vichada|   13|<br/>
+|San Andrés islas|    2|<br/>
+|         Bolívar|    8|<br/>
+|            null|  292|<br/>
+|           Huila|    4|<br/>
+|        Putumayo|    3|<br/>
+|            Meta|   35|<br/>
+|       Santander|   14|<br/>
+|        Casanare|   82|<br/>
+|           Cauca|    4|<br/>
+|         Guainía|    6|<br/>
 +----------------+-----+
 ## categoria - DoubleType
 Categoría del aeropuerto o aeródromo
@@ -140,11 +140,11 @@ Categoría del aeropuerto o aeródromo
 +-------------+-----+
 |    categoria|count|
 +-------------+-----+
-|    Aeródromo|  231|
-|     Nacional|   21|
-|         null|  292|
-|Internacional|   14|
-|     Regional|   26|
+|    Aeródromo|  231|<br/>
+|     Nacional|   21|<br/>
+|         null|  292|<br/>
+|Internacional|   14|<br/>
+|     Regional|   26|<br/>
 +-------------+-----+
 ## latitud - DoubleType
 Latitud en la cual se encuentra ubicado el aeropuerto
@@ -158,26 +158,26 @@ Propietario del aeropuerto o aeródromo
 +--------------------+-----+
 |         propietario|count|
 +--------------------+-----+
-| CARLOS E. CONTRERAS|    2|
-|FERNANDO TOVAR TA...|    1|
-|       TRIPENTA S.A.|    1|
-|        CRIAGAN S.A.|    1|
-|MILTON A. SALAZAR...|    2|
-|       CORREGIMIENTO|    1|
-|LUIS F. CASTILLO ...|    1|
-|             INCAUCA|    2|
-|MARIA DEL S. MONTOYA|    1|
-|                 nan|    3|
-|          ALIAR S.A.|    1|
-|SANTIAGO PULIDO NIÑO|    2|
-| EMPRESA GUACHARACAS|    1|
-|CARMEN A. CABEZAS...|    2|
-|IRMA HERNANDEZ DE M.|    2|
-|        FADELCE LTDA|    1|
-|ELIAS ACOSTA Y CI...|    2|
-|SOCIEDAD COLOMBIA...|    1|
-|           MUNICIPIO|   32|
-|        NELLY ZARATE|    1|
+| CARLOS E. CONTRERAS|    2|<br/>
+|FERNANDO TOVAR TA...|    1|<br/>
+|       TRIPENTA S.A.|    1|<br/>
+|        CRIAGAN S.A.|    1|<br/>
+|MILTON A. SALAZAR...|    2|<br/>
+|       CORREGIMIENTO|    1|<br/>
+|LUIS F. CASTILLO ...|    1|<br/>
+|             INCAUCA|    2|<br/>
+|MARIA DEL S. MONTOYA|    1|<br/>
+|                 nan|    3|<br/>
+|          ALIAR S.A.|    1|<br/>
+|SANTIAGO PULIDO NIÑO|    2|<br/>
+| EMPRESA GUACHARACAS|    1|<br/>
+|CARMEN A. CABEZAS...|    2|<br/>
+|IRMA HERNANDEZ DE M.|    2|<br/>
+|        FADELCE LTDA|    1|<br/>
+|ELIAS ACOSTA Y CI...|    2|<br/>
+|SOCIEDAD COLOMBIA...|    1|<br/>
+|           MUNICIPIO|   32|<br/>
+|        NELLY ZARATE|    1|<br/>
 +--------------------+-----+
 
 ## explotador - StringType
@@ -186,26 +186,26 @@ Explotador del aeropuerto o aeródromo
 +--------------------+-----+
 |          explotador|count|
 +--------------------+-----+
-|ING.RISARALDA-ASO...|    2|
-|RES. INDIGENA ORIPGA|    2|
-|          FUMILLANOS|    1|
-|ENRIQUE MORALES N...|    2|
-|       CORREGIMIENTO|    1|
-|LUIS F. CASTILLO ...|    1|
-| MARIA A. PACHECO O.|    3|
-|       JAKOB OLIVIER|    2|
-|  COMERCIALIZAD. ECO|    2|
-|PERENCO COLOMBIA ...|    1|
-|          ALIAR S.A.|    1|
-|            EL MISMO|   13|
-|MONICA COLOMBIA LTDA|    1|
-|          ASAM LTDA.|    5|
-|        FADELCE LTDA|    1|
-|           SFA- LTDA|    1|
-|           CCA. LTDA|    1|
-|           MUNICIPIO|   26|
-|FRANCISCO H. MART...|    1|
-|    AEROPENORT LTDA.|    5|
+|ING.RISARALDA-ASO...|    2|<br/>
+|RES. INDIGENA ORIPGA|    2|<br/>
+|          FUMILLANOS|    1|<br/>
+|ENRIQUE MORALES N...|    2|<br/>
+|       CORREGIMIENTO|    1|<br/>
+|LUIS F. CASTILLO ...|    1|<br/>
+| MARIA A. PACHECO O.|    3|<br/>
+|       JAKOB OLIVIER|    2|<br/>
+|  COMERCIALIZAD. ECO|    2|<br/>
+|PERENCO COLOMBIA ...|    1|<br/>
+|          ALIAR S.A.|    1|<br/>
+|            EL MISMO|   13|<br/>
+|MONICA COLOMBIA LTDA|    1|<br/>
+|          ASAM LTDA.|    5|<br/>
+|        FADELCE LTDA|    1|<br/>
+|           SFA- LTDA|    1|<br/>
+|           CCA. LTDA|    1|<br/>
+|           MUNICIPIO|   26|<br/>
+|FRANCISCO H. MART...|    1|<br/>
+|    AEROPENORT LTDA.|    5|<br/>
 +--------------------+-----+
 ## longitud_pista - DoubleType
 Longitud medida en metros de la pista
@@ -237,22 +237,22 @@ Tolerabilidad del riesgo del aeropuerto o aeródromo
 +-----+-----+
 |clase|count|
 +-----+-----+
-|   4C|    9|
-|   4E|    3|
-|   0B|    1|
-|   1C|    3|
-|   1A|  173|
-|   2A|   17|
-| null|  292|
-|   4D|    5|
-|   2B|    9|
-|   4A|    1|
-|   3B|    5|
-|   3A|    2|
-|   2C|   11|
-|   UL|   21|
-|   1B|    1|
-|   3C|   31|
+|   4C|    9|<br/>
+|   4E|    3|<br/>
+|   0B|    1|<br/>
+|   1C|    3|<br/>
+|   1A|  173|<br/>
+|   2A|   17|<br/>
+| null|  292|<br/>
+|   4D|    5|<br/>
+|   2B|    9|<br/>
+|   4A|    1|<br/>
+|   3B|    5|<br/>
+|   3A|    2|<br/>
+|   2C|   11|<br/>
+|   UL|   21|<br/>
+|   1B|    1|<br/>
+|   3C|   31|<br/>
 +-----+-----+
 
 ## tipo - StringType
@@ -261,11 +261,11 @@ Uso se que le da al aeropuerto o aeródromo
 +----------+-----+
 |      tipo|count|
 +----------+-----+
-| Aerocivil|   80|
-|      null|  292|
-|   Privado|   69|
-|   Público|   49|
-|Fumigación|   94|
+| Aerocivil|   80|<br/>
+|      null|  292|<br/>
+|   Privado|   69|<br/>
+|   Público|   49|<br/>
+|Fumigación|   94|<br/>
 +----------+-----+
 
 ## numero_vuelos_origen - StringType
@@ -274,26 +274,26 @@ Número total de vuelos cuyo origen es el aeropuerto o aeródromo del último a�
 +--------------------+-----+
 |numero_vuelos_origen|count|
 +--------------------+-----+
-|            244452.0|    1|
-|            963136.0|    1|
-|                51.0|    1|
-|                11.0|    1|
-|            353329.0|    1|
-|             14822.0|    1|
-|              1122.0|    1|
-|            119198.0|    1|
-|              3504.0|    1|
-|            131998.0|    1|
-|            187664.0|    1|
-|            918033.0|    1|
-|            178332.0|    1|
-|             12101.0|    1|
-|            988981.0|    1|
-|                 nan|   71|
-|               226.0|    1|
-|             91841.0|    1|
-|              2486.0|    1|
-|                 2.0|    8|
+|            244452.0|    1|<br/>
+|            963136.0|    1|<br/>
+|                51.0|    1|<br/>
+|                11.0|    1|<br/>
+|            353329.0|    1|<br/>
+|             14822.0|    1|<br/>
+|              1122.0|    1|<br/>
+|            119198.0|    1|<br/>
+|              3504.0|    1|<br/>
+|            131998.0|    1|<br/>
+|            187664.0|    1|<br/>
+|            918033.0|    1|<br/>
+|            178332.0|    1|<br/>
+|             12101.0|    1|<br/>
+|            988981.0|    1|<br/>
+|                 nan|   71|<br/>
+|               226.0|    1|<br/>
+|             91841.0|    1|<br/>
+|              2486.0|    1|<br/>
+|                 2.0|    8|<br/>
 +--------------------+-----+
 
 ## gcd_departamento - IntegerType
