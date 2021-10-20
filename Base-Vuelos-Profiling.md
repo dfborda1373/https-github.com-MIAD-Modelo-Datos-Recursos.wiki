@@ -1,0 +1,13 @@
+## ano
+## mes
+## origen
+## destino
+## tipo_equipo
+## tipo_vuelo
+## trafico
+## empresa
+## vuelos
+## sillas
+## carga_ofrecida
+## pasajeros
+## carga_bordo
